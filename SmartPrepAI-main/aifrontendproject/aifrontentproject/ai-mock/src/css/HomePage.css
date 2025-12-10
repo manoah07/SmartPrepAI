@@ -1,0 +1,398 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Roboto+Slab:wght@100..900&display=swap');
+/* Ensure the body and html elements take up the full height */
+html, body {
+    height: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    overflow: hidden;
+}
+
+body {
+  background-image: url("../../public/assets/backgroundTL.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  color: #333;
+}
+*{
+    font-family: "Roboto Slab", serif;
+}
+  
+*::selection
+{
+  background-color: #6C63FF;
+  color: #ffffff;
+}
+:root {
+    --accent-fresher: #4CAF50; /* Brighter green */
+    --accent-intermediate: #FFC107; /* Vibrant orange */
+    --accent-experienced: #F44336; /* Rich red */
+    --disabled-accent: #BDBDBD; /* Neutral gray */
+}
+
+/* Parent container must have a height set for children to use percentage heights */
+.Home-div {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+img, svg {
+    vertical-align: middle; /* Aligns image/SVG content vertically to the middle */
+    margin-left: -19px; /* Adjusts left margin to shift the image */
+}
+
+.header-div {
+    width: 100%;
+    height: 10vh; /* Set height relative to the viewport */
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Ensures logo is on the left and text is centered */
+    padding: 0 20px; /* Adds padding on left and right */
+    background: #2e138a; /* Dark purple */
+}
+
+.header-logo {
+    height: 80px;
+    width: auto; /* Ensures the image maintains its aspect ratio */
+}
+
+.header-text {
+    flex-grow: 1; /* Allows the text to center properly */
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(to right, #e2eefe, #005be1);
+    -webkit-text-fill-color: transparent;
+    margin: 0;
+}
+
+.context-div {
+    width: 100%;
+    height: 80vh; /* Set height relative to the viewport */
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+    overflow: hidden; /* Ensure the pseudo-element does not cause overflow */
+    padding: 10px;
+}
+
+.video-tag {
+    position: relative;
+    top: 0;
+    right: 20px;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    z-index: -1; /* Place it behind the content */
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.text-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    z-index: 1;
+    position: relative; 
+}
+.Typing-effect{
+    width: 80%;
+    min-height: 20vh;
+    max-height: auto;
+    word-wrap: break-word;
+    font-family: "Roboto Slab", serif;
+    color: #212121;
+    font-size: 35px;
+    padding: 10px;
+    font-weight: bold;
+}
+.Typing-effect p{
+    width: 75%;
+}
+
+.video-div {
+    width: 40%;
+    border: none;
+}
+.getStartedButton {
+    width: 25%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #140ba9;
+    color: white;
+    font-size: 15px;
+    position: relative; /* Position it absolutely */
+    bottom: -40px; /* Adjust position as needed */
+    z-index: 2; /* Ensure this is above relevant elements */
+    cursor: pointer;
+    transition: box-shadow 0.3s ease-in-out, background-color 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    margin-left: -390px;
+}
+
+.jobTitle-div {
+    background-color: rgba(33, 33, 33, 0.9);
+    width: 30%;
+    height: 50%;
+    color: #F5F5F5;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.7);
+    z-index: 9; /* Ensure this is higher than other absolute elements */
+}
+
+/* Transition-related styles */
+.getStartedButton, .jobTitle-div {
+    opacity: 1; /* Ensure visible state starts with full opacity */
+    transform: translateY(0); /* Ensure visible state starts with no offset */
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.StartInterviewButton {
+    width: 45%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #6C63FF;
+    color: white;
+    font-size: 15px;
+    position: relative;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.joblabel {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.jobinput {
+    font-size: 15px;
+    width: 60%;
+    height: 10%;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5%;
+    padding-left: 10px !important;
+}
+
+.jobinput:focus {
+    outline: none;
+    border: 2px solid #6C63FF;
+}
+.jobinput:disabled {
+    background-color: #E0E0E0;
+    color: #757575;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+.Left-arrow {
+    position: absolute;
+    padding: 8px 10px 10px 10px;
+    font-size: 50px;
+    top: 0;
+    left: 0;
+    cursor: pointer;
+    transition: color 0.3s ease-in-out;
+    color: white;
+}
+
+.context-div button {
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.getStartedButton:hover,
+.context-div button:hover {
+    box-shadow: 0px 2px 15px #6C63FF;
+    background-color: #574b90;
+}
+
+.Left-arrow:hover {
+    color: #FFD54F;
+}
+.radio-div{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto Slab", serif;
+    gap:10px;
+    margin-right: 10px; /* Space between radio and label text */
+    cursor: pointer;
+}
+.radio-div input{
+    margin-right: 7px;
+}
+.radio-div input[type="radio"][value="fresher"]:checked {
+    accent-color: var(--accent-fresher);
+  }
+  
+  .radio-div input[type="radio"][value="intermediate"]:checked  {
+    accent-color: var(--accent-intermediate);
+  }
+  
+  .radio-div input[type="radio"][value="experienced"]:checked {
+    accent-color: var(--accent-experienced);
+  }
+
+.radio-div input[type='radio']:disabled {
+    background-color: white;
+    border: 2px solid #ccc;
+    cursor: not-allowed;
+}
+
+.radio-div input[type='radio']:disabled + label {
+    color: #999;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+.radio-div input[type='radio']:checked:disabled {
+    accent-color: var(--disabled-accent);
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(20px); /* Moves the element down by 20px */
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    pointer-events: none; /* Prevent interactions when hidden */
+}
+
+/* Responsive styles */
+@media (max-width: 1200px) {
+    .jobTitle-div {
+        width: 52%;
+        height: 280px;
+    }
+}
+
+@media (max-width: 768px) {
+    html, body {
+        overflow:visible;
+    }
+    .Typing-effect{
+        width: 100%;
+        font-size: 20px;
+    }
+    .Typing-effect p{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+    .context-div {
+        flex-direction: column;
+        overflow-y: scroll;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    .text-div, .video-div {
+        width: 90%;
+    }
+    .video-div {
+        height:80%;
+        width:100%;
+        order: -1;
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .video-tag {
+        position: relative;
+        top: 0;
+        right: 0;
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        border-radius: 10px;
+    }
+
+    .header-text {
+        font-size: 6vw;
+    }
+    .jobTitle-div {
+        width: 90%;
+        height: 280px;
+    }
+    .joblabel {
+        font-size: 5vw;
+    }
+    .getStartedButton,
+    .StartInterviewButton {
+        width: 50%;
+        height: 40px;
+        padding: 10px;
+    }
+    .getStartedButton{
+        bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-text {
+        font-size: 8vw;
+    }
+    .Typing-effect{
+        width: 100%;
+        font-size: 20px;
+    }
+    .Typing-effect p{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+    .joblabel {
+        font-size: 6vw;
+    }
+    .getStartedButton, .StartInterviewButton {
+        width: 70%;
+        height: 40px;
+        padding: 10px;
+    }
+    .getStartedButton{
+        bottom: 15px;
+    }
+    .jobinput {
+        width: 80%;
+    }
+    .jobType-select {
+        width: 82%;
+    }
+    .jobTitle-div {
+        height: 250px;
+    }
+    .radio-div label{
+        font-size: 4vw;
+    }
+    .video-tag {
+        border-radius: 10px;
+    }
+}

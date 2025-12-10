@@ -1,0 +1,323 @@
+/* Main container for the entire interview */
+.Main-interview-div {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+  background-color: #f0f0f0;
+}
+
+/* Interview layout container */
+.interview-div {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+  max-width: 1600px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  flex-wrap: wrap;
+}
+
+/* Video display section */
+.videoDisplay-div {
+  width: 40%;
+  height: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Content container for questions and answers */
+.content-div {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  height: 100%;
+}
+
+/* Question display section */
+.questionDisplay-div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+/* Question number and navigation icons */
+.questionNumber-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.line-div {
+  flex: 1;
+  height: 2px;
+  background-color: #ddd;
+  margin: 0 5px;
+}
+
+/* Number icons for question tracking */
+.numberIcon {
+  font-size: 24px;
+  color: gray;
+  transition: color 0.5s ease-in-out;
+}
+
+.numberIcon.active {
+  color: blue;
+}
+
+.numberIcon.skipped {
+  color: red;
+}
+
+.numberIcon.next {
+  color: green;
+}
+
+.Number1-div, .Number2-div, .Number3-div, .Number4-div, .Number5-div {
+  position: relative;
+}
+
+/* Question text display */
+.question-div {
+  width: 100%;
+  padding: 10px;
+  font-size: 1.2rem;
+  text-align: left;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.question-div h3 {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* Answer display section */
+.answerDisplay-div {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #4CAF50;
+  border-radius: 10px;
+  margin-top: 20px;
+  min-height: 100px;
+  background-color: #f5f5f5;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.placeholder-div {
+  color: #bbb;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+/* Answer transcript styling */
+.answer-transcript {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Button container */
+.buttonDisplay-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Button styling */
+button {
+  width: 23%;
+  height: 45px;
+  border-radius: 10px;
+  border: none;
+  background-color: #f5f5f5;
+  color: black;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+  background-color: #edc215;
+  color: white;
+}
+
+button:disabled {
+  background-color: #e0e0e0;
+  cursor: not-allowed;
+}
+
+.Re-recordAnswerButton {
+  border: 3px solid #4CAF50;
+}
+
+.Re-recordAnswerButton:hover {
+  background-color: #4CAF50;
+}
+
+.skipButton {
+  border: 3px solid #edc215;
+}
+
+.skipButton:hover {
+  background-color: #edc215;
+}
+
+.nextButton {
+  border: 3px solid #3b3bef;
+}
+
+.nextButton:hover {
+  background-color: #3b3bef;
+  color: white;
+}
+
+.stopButton {
+  border: 3px solid #e70303;
+}
+
+.stopButton:hover {
+  background-color: #e70303;
+  color: white;
+}
+
+/* Submit button */
+.SubmitButton {
+  background-color: #4CAF50;
+  border: 3px solid #4CAF50;
+}
+
+.SubmitButton:hover {
+  background-color: #45a049;
+  color: white;
+}
+
+/* Timer display */
+.iconContainer-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon {
+  font-size: 35px;
+  margin-right: 5px;
+}
+
+.number {
+  font-size: 18px;
+  font-weight: bold;
+  background-color: white;
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+
+.hidden1 {
+  display: none;
+}
+
+.display {
+  display: block;
+}
+
+/* Responsive Design */
+@media (max-width: 1650px) {
+  .question-div p {
+    font-size: 1.1rem;
+  }
+
+  .answer-transcript {
+    font-size: 1.05rem;
+  }
+
+  .buttonDisplay-div button {
+    width: 22%;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  .question-div p {
+    font-size: 1.2rem;
+  }
+
+  .answer-transcript {
+    font-size: 1.1rem;
+  }
+
+  .buttonDisplay-div button {
+    width: 30%;
+    font-size: 1rem;
+  }
+
+  .numberIcon {
+    font-size: 30px;
+  }
+
+  .number {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .interview-div {
+    flex-direction: column;
+  }
+
+  .videoDisplay-div,
+  .content-div {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .answerDisplay-div {
+    height: auto;
+    padding: 15px;
+  }
+
+  .buttonDisplay-div {
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .buttonDisplay-div button {
+    width: 90%;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .buttonDisplay-div button {
+    width: 100%;
+    font-size: 1.1rem;
+    margin: 5px 0;
+  }
+
+  .numberIcon {
+    font-size: 24px;
+  }
+
+  .icon {
+    font-size: 28px;
+  }
+}
